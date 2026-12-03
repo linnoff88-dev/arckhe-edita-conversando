@@ -1,6 +1,6 @@
 # Editar conversando
 
-[![Editar conversando](guia/assets/banner-es.jpg)](https://inematds.github.io/edita-conversando/guia/es/)
+[![Editar conversando](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-edita-conversando/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -18,7 +18,7 @@ Codex, y este kit hace lo mismo **gratis, en tu computadora**, con cualquier age
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/edita-conversando/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-edita-conversando/guia/es/**
 
 ## El método en 5 pasos
 
@@ -35,7 +35,7 @@ Prompts listos para cada paso (en portugués): [`prompts/PROMPTS.md`](prompts/PR
 ## Empieza pegando esto en tu agente (abierto en la carpeta del video)
 
 ```text
-Lee el repositorio https://github.com/inematds/edita-conversando (README, prompts/PROMPTS.md y ferramentas/editar.py).
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-edita-conversando (README, prompts/PROMPTS.md y ferramentas/editar.py).
 Copia ferramentas/editar.py en esta carpeta. Transcribe mi video con tiempo por palabra (Whisper local, salida JSON con segments[].words, --lingua es para español),
 ejecuta el paso "plano" y muéstrame plano.md. NO cortes nada hasta que yo apruebe.
 ```
@@ -95,4 +95,4 @@ Transcripción con tiempo por palabra (ejemplo con Whisper): `whisper bruto.mp4 
 Ver [`LIMITES.md`](LIMITES.md) (en portugués): el plugin de CapCut no se probó aquí; la apertura del `.mlt`/`.edl` en los editores
 no se probó en esta máquina; el detector de frases repetidas solo revisa frases vecinas (una repetición dentro de la misma frase pasa sin detectarse); el proyecto .mlt/.edl es para editores de computadora, no se abre en CapCut.
 
-Licencia MIT · contenido abierto y gratuito de **[inema.club](https://inema.club)**.
+Licencia MIT · contenido abierto y gratuito de **[https://linnoff88-dev.github.io/arckhe-edita-conversando](https://linnoff88-dev.github.io/arckhe-edita-conversando)**.

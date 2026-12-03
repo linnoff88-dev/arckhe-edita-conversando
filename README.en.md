@@ -1,6 +1,6 @@
 # Edit by talking
 
-[![Edit by talking](guia/assets/banner-en.jpg)](https://inematds.github.io/edita-conversando/guia/en/)
+[![Edit by talking](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-edita-conversando/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -20,7 +20,7 @@ Claude Code) or by hand.
 
 ## 📖 User guide
 
-Full guide (landing page + step by step): **https://inematds.github.io/edita-conversando/guia/en/**
+Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-edita-conversando/guia/en/**
 
 ## The method in 5 steps
 
@@ -37,7 +37,7 @@ Ready-made prompts for each step: [`prompts/PROMPTS.md`](prompts/PROMPTS.md) (in
 ## Start by pasting this into your agent (opened in the video folder)
 
 ```text
-Read the repository https://github.com/inematds/edita-conversando (README, prompts/PROMPTS.md and ferramentas/editar.py).
+Read the repository https://github.com/linnoff88-dev/arckhe-edita-conversando (README, prompts/PROMPTS.md and ferramentas/editar.py).
 Copy ferramentas/editar.py into this folder. Transcribe my video with word-level timestamps (local Whisper, JSON output with segments[].words, --lingua en for English),
 run the "plano" step and show me plano.md. Do NOT cut anything until I approve.
 ```
@@ -99,4 +99,4 @@ in the editors was not tested on this machine; the repeated-sentence detector on
 (repetition within the same sentence gets through); the .mlt/.edl project is for desktop editors and does not open in
 CapCut.
 
-MIT License · open and free content from **[inema.club](https://inema.club)**.
+MIT License · open and free content from **[https://linnoff88-dev.github.io/arckhe-edita-conversando](https://linnoff88-dev.github.io/arckhe-edita-conversando)**.

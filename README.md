@@ -1,6 +1,6 @@
 # Editar conversando
 
-[![Editar conversando](guia/assets/banner.jpg)](https://inematds.github.io/edita-conversando/guia/)
+[![Editar conversando](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-edita-conversando/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -18,7 +18,7 @@ Codex, e este kit faz o mesmo **de graça, no seu computador**, com qualquer age
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/edita-conversando/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-edita-conversando/guia/**
 
 ## O método em 5 passos
 
@@ -35,7 +35,7 @@ Prompts prontos de cada passo: [`prompts/PROMPTS.md`](prompts/PROMPTS.md).
 ## Comece colando isto no seu agente (aberto na pasta do vídeo)
 
 ```text
-Leia o repositório https://github.com/inematds/edita-conversando (README, prompts/PROMPTS.md e ferramentas/editar.py).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-edita-conversando (README, prompts/PROMPTS.md e ferramentas/editar.py).
 Copie ferramentas/editar.py para esta pasta. Transcreva o meu vídeo com tempo por palavra (Whisper local, saída JSON com segments[].words),
 rode o passo "plano" e me mostre o plano.md. NÃO corte nada até eu aprovar.
 ```
@@ -95,4 +95,4 @@ Transcrição com tempo por palavra (exemplo com Whisper): `whisper bruto.mp4 --
 Ver [`LIMITES.md`](LIMITES.md): o plugin do CapCut não foi testado aqui; a abertura do `.mlt`/`.edl` nos editores
 não foi testada nesta máquina; o detector de frase repetida só olha frases vizinhas (repetição dentro da mesma frase passa); o projeto .mlt/.edl é para editor de computador, não abre no CapCut.
 
-Licença MIT · conteúdo aberto e gratuito do **[inema.club](https://inema.club)**.
+Licença MIT · conteúdo aberto e gratuito do **[https://linnoff88-dev.github.io/arckhe-edita-conversando](https://linnoff88-dev.github.io/arckhe-edita-conversando)**.

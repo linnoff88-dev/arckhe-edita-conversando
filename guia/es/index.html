@@ -4,33 +4,34 @@
 -->
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Editar conversando: plan con tiempos antes del corte, tú apruebas</title>
-<meta name="description" content="Kit gratuito de INEMA. Pides la edición del video con tus palabras, la IA muestra el plan con el tiempo de cada corte, tú apruebas, recibes el borrador con subtítulos, pides una corrección puntual y abres el proyecto en tu editor.">
+<meta name="description" content="Kit gratuito de ARCKHÉ AI. Pides la edición del video con tus palabras, la IA muestra el plan con el tiempo de cada corte, tú apruebas, recibes el borrador con subtítulos, pides una corrección puntual y abres el proyecto en tu editor.">
 <meta property="og:title" content="Editar conversando">
-<meta property="og:description" content="Plan con tiempos antes del corte. Tú apruebas. Kit gratis en inema.club, directo en internet.">
-<meta property="og:image" content="https://inematds.github.io/edita-conversando/guia/assets/banner-es.jpg">
+<meta property="og:description" content="Plan con tiempos antes del corte. Tú apruebas. Kit gratis en https://linnoff88-dev.github.io/arckhe-edita-conversando, directo en internet.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-edita-conversando/guia/assets/../capa/capa.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
-    --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;      /* amarelo como preenchimento + letra sobre ele */
-    --amb-t:#FACC15;                      /* amarelo como letra: só no escuro */
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a; --dash:#4b4b5a;
+    --txt:#e8e6e0; --mut:#9a97a8;
+    --fill:#6C67BD; --tinta:#0a0a14;      /* amarelo como preenchimento + letra sobre ele */
+    --amb-t:#6C67BD;                      /* amarelo como letra: só no escuro */
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#1a1a2e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309;
+    --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   *{box-sizing:border-box}
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -52,7 +53,7 @@
   .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .lang{display:inline-flex;gap:2px}
   .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
   .lang a.on{color:var(--txt);background:var(--bg2)}
@@ -61,11 +62,11 @@
   .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:40px;padding-bottom:56px}
   .hero h1{letter-spacing:-.03em}
   .nome{display:inline-block;font:800 .9375rem/1.2 Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px}
-  body.light .nome{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .25em}
+  body.light .nome{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .25em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.04}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.09rem,1.5vw,1.22rem);line-height:1.55;margin-top:18px;max-width:33em}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -158,7 +159,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -195,7 +196,7 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .vigia{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.1rem,2vw,1.35rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
   .banner{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
   .banner img,.largo img,.pub img{display:block;width:100%;height:auto}
@@ -277,12 +278,12 @@
   .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
   .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
   .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
-  body.light .ping{fill:#854d0e}
-  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  body.light .ping{fill:#6C67BD}
+  .tok{fill:var(--amb)} body.light .tok{fill:#6C67BD}
   .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
   .falha{font:600 11.5px Sora,sans-serif;fill:var(--bad)}  /* v2.2: duas imagens à direita no topo (banner ao lado do título, hero ao lado do botão) */
-  :root{--amb:#FACC15;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
-  body.light{--amb:#a16207;--bad:#A83426;--nd:#ffffff;--ndon:#FEF9C3}
+  :root{--amb:#6C67BD;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
+  body.light{--amb:#6C67BD;--bad:#A83426;--nd:#ffffff;--ndon:#6C67BD}
   .hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:center}
   .h-top{grid-area:top}.h-bot{grid-area:bot}
   .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
@@ -354,9 +355,9 @@
 
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-edita-conversando" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-edita-conversando" target="_blank" rel="noopener">PRO</a>
   </span>
   <nav class="menu" aria-label="Secciones">
     <a href="#jeitos">2 caminos</a><a href="#importantes">Cuestiones</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a>
@@ -376,7 +377,7 @@
     </h1>
     <p class="lead">Grabas en diez minutos y la edición se come la noche. Con el método editar conversando, dices qué mantener y qué quitar, la IA muestra el plan de edición con el tiempo de cada corte y espera tu sí. Recibes el video limpio con subtítulos y pides una corrección puntual, si quieres.</p>
   </div>
-  <figure class="f2"><img src="../assets/banner-es.jpg" alt="Editar conversando: plan con tiempos antes del corte, tú apruebas" width="1400" height="788"></figure>
+  <figure class="f2"><img src="../assets/../capa/capa.png" alt="Editar conversando: plan con tiempos antes del corte, tú apruebas" width="1400" height="788"></figure>
   <div class="h-bot">
     <div class="cta">
       <a class="btn" href="#comecar">Copiar el pedido y empezar
@@ -427,7 +428,7 @@
 </div></section>
 
 <section id="passos"><div class="wrap">
-  <figure class="largo topo-sec"><img src="../assets/banner-grade-es.jpg" alt="Los pasos de editar conversando: pedido, plan con tiempos, aprobación, borrador, corrección y proyecto editable" loading="lazy" width="1400" height="788"></figure>
+  <figure class="largo topo-sec"><img src="../assets/../capa/capa.png" alt="Los pasos de editar conversando: pedido, plan con tiempos, aprobación, borrador, corrección y proyecto editable" loading="lazy" width="1400" height="788"></figure>
   <hr class="risco">
   <p class="kicker">Cómo funciona</p>
   <h2>Cómo funciona, en 5 pasos</h2>
@@ -525,7 +526,7 @@
       <p>Tu IA (Codex o Claude Code) usa una pequeña herramienta del kit: transcribe, arma el plan, espera tu sí, corta, subtitula, aplica la corrección puntual y exporta un proyecto que se abre en los editores más comunes.</p>
       <p class="analogia"><b>Como en el día a día:</b> es la misma costurera, pero trabajando en tu casa. Ella marca con alfileres, tú te pruebas, ella cose, y la ropa nunca sale de tu armario.</p>
       <ul class="chips"><li>gratuito y abierto</li><li>el video no sale de la máquina</li><li>funciona en Codex y en Claude Code</li></ul>
-      <p class="origem">Probado en una grabación real de cámara, con las cifras en la sección Medido. El código está en el <a href="https://github.com/inematds/edita-conversando" target="_blank" rel="noopener">repositorio (en portugués)</a>.</p>
+      <p class="origem">Probado en una grabación real de cámara, con las cifras en la sección Medido. El código está en el <a href="https://github.com/linnoff88-dev/arckhe-edita-conversando" target="_blank" rel="noopener">repositorio (en portugués)</a>.</p>
       </div>
     </article>
   </div>
@@ -603,7 +604,7 @@
         <li><div><strong>Instalar el plugin de CapCut por ti.</strong><span>El kit explica el camino y pide revisarlo antes, pero no probamos el plugin.</span></div></li>
         <li><div><strong>Acertar todo solo.</strong><span>Los subtítulos pueden fallar en nombres propios y términos técnicos. Por eso existen el plan y el proyecto editable.</span></div></li>
         <li><div><strong>Encontrar todas las repeticiones.</strong><span>Detecta la frase repetida inmediatamente después. Las palabras repetidas dentro de la misma frase ("destruindo tudo, enchente destruindo tudo") se escapan: en la prueba, se escapó una. Por eso lees el plan.</span></div></li><li><div><strong>Abrir el proyecto en CapCut.</strong><span>El proyecto es para editores de computadora. En CapCut, usa el video terminado y los subtítulos.</span></div></li>
-        <li><div><strong>Hacer cortes creativos (B-roll, efectos).</strong><span>El foco es limpiar el habla. Para estilo e imágenes de apoyo, mira el kit <a href="https://inematds.github.io/claude-edita-seu-video/guia/" target="_blank" rel="noopener">Claude edita tu video (en portugués)</a>.</span></div></li>
+        <li><div><strong>Hacer cortes creativos (B-roll, efectos).</strong><span>El foco es limpiar el habla. Para estilo e imágenes de apoyo, mira el kit <a href="https://linnoff88-dev.github.io/arckhe-edita-conversando/guia/" target="_blank" rel="noopener">Claude edita tu video (en portugués)</a>.</span></div></li>
       </ul>
     </div>
   </div>
@@ -623,13 +624,13 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar el pedido</span></button>
     </div>
-<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/edita-conversando (el README, prompts/PROMPTS.md y ferramentas/editar.py). Quiero editar el video que está en esta carpeta conversando contigo. Pregúntame qué quiero MANTENER (mi voz, el orden de los puntos), QUITAR (muletillas, frases repetidas, pausas que distraen) y PRESERVAR (pausas que ayudan a entender) y qué palabras destacar en los subtítulos. Di qué hace falta instalar (ffmpeg y una transcripción con tiempo por palabra) e instálalo solo con mi sí. Después transcribe, ejecuta el paso "plano" y muéstrame el plan de edición con el tiempo de cada cambio, en lenguaje sencillo. NO cortes nada antes de que yo apruebe. Con la aprobación: haz el borrador con subtítulos, acepta correcciones puntuales sin tocar el resto y exporta el proyecto para el editor que yo use.</pre>
+<pre id="pedidoTxt">Lee el repositorio https://github.com/linnoff88-dev/arckhe-edita-conversando (el README, prompts/PROMPTS.md y ferramentas/editar.py). Quiero editar el video que está en esta carpeta conversando contigo. Pregúntame qué quiero MANTENER (mi voz, el orden de los puntos), QUITAR (muletillas, frases repetidas, pausas que distraen) y PRESERVAR (pausas que ayudan a entender) y qué palabras destacar en los subtítulos. Di qué hace falta instalar (ffmpeg y una transcripción con tiempo por palabra) e instálalo solo con mi sí. Después transcribe, ejecuta el paso "plano" y muéstrame el plan de edición con el tiempo de cada cambio, en lenguaje sencillo. NO cortes nada antes de que yo apruebe. Con la aprobación: haz el borrador con subtítulos, acepta correcciones puntuales sin tocar el resto y exporta el proyecto para el editor que yo use.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
-    <div class="bloco"><h3>¿Solo quieres entender, sin instalar?</h3><p class="mut">Los dos flujos animados de arriba y las dos cuestiones son la explicación completa. Los planes reales de la simulación están en la carpeta de <a href="https://github.com/inematds/edita-conversando/tree/main/exemplos/simulacao" target="_blank" rel="noopener">ejemplos (en portugués)</a>.</p></div>
-    <div class="bloco"><h3>¿Dónde descargarlo?</h3><p class="mut">No hay instalador: es una pequeña herramienta en Python. <a href="https://github.com/inematds/edita-conversando/archive/refs/heads/main.zip">Descarga el ZIP del kit</a> o mira el <a href="https://github.com/inematds/edita-conversando" target="_blank" rel="noopener">repositorio (en portugués)</a>.</p></div>
-    <div class="bloco"><h3>¿Es técnico?</h3><p class="mut">Los comandos, las pruebas y los límites están en el <a href="https://github.com/inematds/edita-conversando#readme" target="_blank" rel="noopener">README (en portugués)</a>.</p></div>
+    <div class="bloco"><h3>¿Solo quieres entender, sin instalar?</h3><p class="mut">Los dos flujos animados de arriba y las dos cuestiones son la explicación completa. Los planes reales de la simulación están en la carpeta de <a href="https://github.com/linnoff88-dev/arckhe-edita-conversando/tree/main/exemplos/simulacao" target="_blank" rel="noopener">ejemplos (en portugués)</a>.</p></div>
+    <div class="bloco"><h3>¿Dónde descargarlo?</h3><p class="mut">No hay instalador: es una pequeña herramienta en Python. <a href="https://github.com/linnoff88-dev/arckhe-edita-conversando/archive/refs/heads/main.zip">Descarga el ZIP del kit</a> o mira el <a href="https://github.com/linnoff88-dev/arckhe-edita-conversando" target="_blank" rel="noopener">repositorio (en portugués)</a>.</p></div>
+    <div class="bloco"><h3>¿Es técnico?</h3><p class="mut">Los comandos, las pruebas y los límites están en el <a href="https://github.com/linnoff88-dev/arckhe-edita-conversando#readme" target="_blank" rel="noopener">README (en portugués)</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -666,7 +667,7 @@
 
 <section class="fecho"><div class="wrap">
   <h2>Y tú: ¿cuánto de tu semana se va en cortar pausas?</h2>
-  <p>Ven a contarlo y a ver otros kits gratuitos en <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, directo en internet.</p>
+  <p>Ven a contarlo y a ver otros kits gratuitos en <a href="https://linnoff88-dev.github.io/arckhe-edita-conversando" target="_blank" rel="noopener">https://linnoff88-dev.github.io/arckhe-edita-conversando</a>, directo en internet.</p>
   <div class="cta"><a class="btn" href="#comecar">Ir al pedido</a></div>
 </div></section>
 
@@ -674,9 +675,9 @@
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>Editar conversando · kit de INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/edita-conversando" target="_blank" rel="noopener">GitHub</a>
+    <span>Editar conversando · kit de ARCKHÉ AI</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-edita-conversando" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-edita-conversando" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

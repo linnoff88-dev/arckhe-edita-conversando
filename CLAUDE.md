@@ -5,7 +5,7 @@ projeto editável. Ferramenta única: `ferramentas/editar.py` (só ffmpeg + Pyth
 
 - Nunca cortar sem o plano aprovado (`aplicar` recusa com código 2).
 - Revisão muda só o item pedido; o resto do plano fica igual.
-- Commits: autor `inematds <inematds@gmail.com>`. Nada de MP4 no repo.
+- Commits: autor `linnoff88-dev <linnoff88-dev@gmail.com>`. Nada de MP4 no repo.
 - Testes: `python3 -m unittest discover -s tests`.
 
 ## O processo, do início ao fim
