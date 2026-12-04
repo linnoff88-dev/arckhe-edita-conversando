@@ -1,6 +1,6 @@
 # Editar conversando
 
-[![Editar conversando](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-edita-conversando/guia/es/)
+[![Editar conversando](https://linnoff88-dev.github.io/arckhe-edita-conversando/guia/)](https://linnoff88-dev.github.io/arckhe-edita-conversando/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

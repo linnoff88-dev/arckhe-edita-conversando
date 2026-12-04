@@ -1,115 +1,11 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>arckhe-edita-conversando — ARCKHÉ AI</title>
-<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-edita-conversando/capa/favicon.ico" type="image/x-icon">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
-.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
-.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
-.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
-.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
-.nav a:hover{border-color:#6C67BD;color:#6C67BD}
-.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
-.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
-.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
-.wrap p{margin:.8rem 0}
-.wrap strong{color:#AA85B1}
-.wrap a{color:#697B93}
-.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
-.wrap li{margin:.4rem 0}
-pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
-code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
-th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
-td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
-img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
-.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
-.rodape a{color:#697B93}
-</style>
-</head>
-<body>
-<div class="hero"><h1>arckhe-edita-conversando</h1><p>🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)</p></div>
-<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-edita-conversando/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-edita-conversando/guia/">Guia</a></div>
-<div class="wrap">
-<h1>Editar conversando</h1>
-<p><a href="capa/capa.png">![Editar conversando</a>](https://linnoff88-dev.github.io/arckhe-edita-conversando/guia/)</p>
-<p><strong>🇧🇷 <a href="README.md">Português</a> · 🇺🇸 <a href="README.en.md">English</a> · 🇪🇸 <a href="README.es.md">Español</a></strong></p>
-<h2>O que é</h2>
-<p>Um kit gratuito para editar a sua gravação conversando com a IA, sem perder o controle. Serve para quem grava falando</p>
-<p>para a câmera (criador, professor, pequeno negócio) e perde horas cortando pausa e frase repetida. A IA mostra um plano</p>
-<p>com o tempo de cada corte, você aprova item por item, recebe o rascunho com legenda, pede uma correção pontual e abre o</p>
-<p>projeto no seu editor. Precisa de um computador e do Codex ou do Claude Code; o vídeo não sai da sua máquina.</p>
-<p>Você grava, fala com pausas e repete frase, e a edição come a sua noite. Agora dá para <strong>pedir a edição em português</strong>:</p>
-<p>o agente te mostra um <strong>plano com tempo antes de cortar</strong>, você aprova, recebe o rascunho com legenda, pede **uma</p>
-<p>correção pontual<strong> e abre o </strong>projeto editável** para o ajuste final. É o método do plugin oficial do CapCut para o</p>
-<p>Codex, e este kit faz o mesmo <strong>de graça, no seu computador</strong>, com qualquer agente (Codex, Claude Code) ou à mão.</p>
-<h2>📖 Guia de uso</h2>
-<p>Guia completo (landing + passo a passo): <strong>https://linnoff88-dev.github.io/arckhe-edita-conversando/guia/</strong></p>
-<h2>O método em 5 passos</h2>
-<table>
-<tr><th>passo</th><th>você</th><th>o agente / o kit</th></tr>
-<tr><th>1. Pedido</th><th>diz o que MANTER, o que TIRAR e o que PRESERVAR</th><th>transcreve com tempo por palavra</th></tr>
-<tr><th>2. Plano</th><th>lê o plano com tempo</th><th>`editar.py plano` → `plano.md` (pausas, muletas, frases repetidas, com motivo) — **nada cortado**</th></tr>
-<tr><th>3. Aprovação</th><th>aprova, recusa o que estiver errado</th><th>`editar.py aprovar --recusar 5,9` → `aplicar` → rascunho + legenda com destaque</th></tr>
-<tr><th>4. Revisão pontual</th><th>pede UMA mudança</th><th>`editar.py revisar --restaurar-depois &quot;trecho&quot;` → só aquele item volta</th></tr>
-<tr><th>5. Projeto editável</th><th>abre no editor e ajusta à mão</th><th>`editar.py exportar` → `projeto.mlt` (Shotcut/Kdenlive) + `projeto.edl` (DaVinci/Premiere) + `.srt`</th></tr>
-</table>
-<p>Prompts prontos de cada passo: <a href="prompts/PROMPTS.md"><code>prompts/PROMPTS.md</code></a>.</p>
-<h2>Comece colando isto no seu agente (aberto na pasta do vídeo)</h2>
-<pre>
+<!DOCTYPE html> <html lang="pt-BR"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>arckhe-edita-conversando — ARCKHÉ AI</title> <link rel="icon" href="https://linnoff88-dev.github.io/arckhe-edita-conversando/capa/favicon.ico" type="image/x-icon"> <style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6c67bd,#697b93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}.hero p{color:#aa85b1;margin:1rem auto;max-width:700px}.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}.nav a{color:#697b93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}.nav a:hover{border-color:#6c67bd;color:#6c67bd}.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}.wrap h2{color:#6c67bd;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}.wrap h3{color:#aa85b1;font-size:1.05rem;margin:1rem 0 .5rem}.wrap p{margin:.8rem 0}.wrap strong{color:#aa85b1}.wrap a{color:#697b93}.wrap ol,.wrap ul{margin:.8rem 0 .8rem 1.3rem}.wrap li{margin:.4rem 0}pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#aa85b1;font-size:.9em}table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}th{background:#14141f;color:#6c67bd;text-align:left;padding:.6rem;border:1px solid #26263a}td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}.rodape a{color:#697b93}</style> </head> <body> <div class="hero"><h1>arckhe-edita-conversando</h1><p>🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)</p></div> <div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-edita-conversando/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-edita-conversando/guia/">Guia</a></div> <div class="wrap"> <h1>Editar conversando</h1> <p><a href="capa/capa.png">![Editar conversando</a>](https://linnoff88-dev.github.io/arckhe-edita-conversando/guia/)</p> <p><strong>🇧🇷 <a href="README.md">Português</a> · 🇺🇸 <a href="README.en.md">English</a> · 🇪🇸 <a href="README.es.md">Español</a></strong></p> <h2>O que é</h2> <p>Um kit gratuito para editar a sua gravação conversando com a IA, sem perder o controle. Serve para quem grava falando</p> <p>para a câmera (criador, professor, pequeno negócio) e perde horas cortando pausa e frase repetida. A IA mostra um plano</p> <p>com o tempo de cada corte, você aprova item por item, recebe o rascunho com legenda, pede uma correção pontual e abre o</p> <p>projeto no seu editor. Precisa de um computador e do Codex ou do Claude Code; o vídeo não sai da sua máquina.</p> <p>Você grava, fala com pausas e repete frase, e a edição come a sua noite. Agora dá para <strong>pedir a edição em português</strong>:</p> <p>o agente te mostra um <strong>plano com tempo antes de cortar</strong>, você aprova, recebe o rascunho com legenda, pede **uma</p> <p>correção pontual<strong> e abre o </strong>projeto editável** para o ajuste final. É o método do plugin oficial do CapCut para o</p> <p>Codex, e este kit faz o mesmo <strong>de graça, no seu computador</strong>, com qualquer agente (Codex, Claude Code) ou à mão.</p> <h2>📖 Guia de uso</h2> <p>Guia completo (landing + passo a passo): <strong>https://linnoff88-dev.github.io/arckhe-edita-conversando/guia/</strong></p> <h2>O método em 5 passos</h2> <table> <tr><th>passo</th><th>você</th><th>o agente / o kit</th></tr> <tr><th>1. Pedido</th><th>diz o que MANTER, o que TIRAR e o que PRESERVAR</th><th>transcreve com tempo por palavra</th></tr> <tr><th>2. Plano</th><th>lê o plano com tempo</th><th>`editar.py plano` → `plano.md` (pausas, muletas, frases repetidas, com motivo) — **nada cortado**</th></tr> <tr><th>3. Aprovação</th><th>aprova, recusa o que estiver errado</th><th>`editar.py aprovar --recusar 5,9` → `aplicar` → rascunho + legenda com destaque</th></tr> <tr><th>4. Revisão pontual</th><th>pede UMA mudança</th><th>`editar.py revisar --restaurar-depois &quot;trecho&quot;` → só aquele item volta</th></tr> <tr><th>5. Projeto editável</th><th>abre no editor e ajusta à mão</th><th>`editar.py exportar` → `projeto.mlt` (Shotcut/Kdenlive) + `projeto.edl` (DaVinci/Premiere) + `.srt`</th></tr> </table> <p>Prompts prontos de cada passo: <a href="prompts/PROMPTS.md"><code>prompts/PROMPTS.md</code></a>.</p> <h2>Comece colando isto no seu agente (aberto na pasta do vídeo)</h2> <pre>
 Leia o repositório https://github.com/linnoff88-dev/arckhe-edita-conversando (README, prompts/PROMPTS.md e ferramentas/editar.py).
 Copie ferramentas/editar.py para esta pasta. Transcreva o meu vídeo com tempo por palavra (Whisper local, saída JSON com segments[].words),
 rode o passo &quot;plano&quot; e me mostre o plano.md. NÃO corte nada até eu aprovar.
-</pre>
-<h2>A simulação real (27/11/2026)</h2>
-<p>Gravação de câmera de 2:12, sem roteiro, falando de um alerta de tornado:</p>
-<table>
-<tr><th>etapa</th><th>resultado</th></tr>
-<tr><th>plano proposto</th><th>21 mudanças: 16 pausas (0,6 a 2,9 s) e 5 &quot;muletas&quot;</th></tr>
-<tr><th>aprovação</th><th>as 5 &quot;muletas&quot; eram o artigo **&quot;um&quot;** (&quot;um tornado&quot;, &quot;um alerta&quot;) → **recusadas**</th></tr>
-<tr><th>rascunho v1</th><th>**2:12,5 → 1:55,4** (−17,1 s), legenda com destaque, 8 s de processamento</th></tr>
-<tr><th>revisão pontual</th><th>&quot;devolve a pausa depois de *eu levanto essa questão*&quot; → só esse item voltou → 1:57,7</th></tr>
-<tr><th>projeto editável</th><th>15 trechos em `projeto.mlt` e `projeto.edl`, legenda `.srt`</th></tr>
-</table>
-<p>Se o corte fosse automático, sem plano, o vídeo teria perdido cinco "um" no meio das frases. **É por isso que o plano</p>
-<p>vem antes do corte.** O kit foi corrigido depois disso: na 0.1.1 "um" só conta como muleta em inglês, e na 0.1.2 um item recusado fica protegido de qualquer outro corte (na 1ª rodada, uma pausa aprovada que caía dentro do "um" levou a palavra junto; os números acima são da rodada corrigida). Tudo em</p>
-<p><a href="exemplos/simulacao/"><code>exemplos/simulacao/</code></a>.</p>
-<h2>Instalação técnica</h2>
-<h3>Precisa de</h3>
-<ul>
-<li><code>ffmpeg</code> e Python 3 (sem bibliotecas extras);</li>
-<li>uma transcrição com tempo por palavra (<code>words.json</code> ou o JSON do Whisper com <code>segments[].words</code>).</li>
-</ul>
-<h3>Testes</h3>
-<p><code>python3 -m unittest discover -s tests</code> → 15 testes (item recusado protegido de outro corte, plano, aprovação, recusa, revisão que muda um item só, legenda que</p>
-<p>acompanha o corte, destaque, projeto MLT/EDL e um vídeo de verdade gerado e cortado pelo ffmpeg).</p>
-<h3>Comandos</h3>
-<pre>
+</pre> <h2>A simulação real (27/11/2026)</h2> <p>Gravação de câmera de 2:12, sem roteiro, falando de um alerta de tornado:</p> <table> <tr><th>etapa</th><th>resultado</th></tr> <tr><th>plano proposto</th><th>21 mudanças: 16 pausas (0,6 a 2,9 s) e 5 &quot;muletas&quot;</th></tr> <tr><th>aprovação</th><th>as 5 &quot;muletas&quot; eram o artigo **&quot;um&quot;** (&quot;um tornado&quot;, &quot;um alerta&quot;) → **recusadas**</th></tr> <tr><th>rascunho v1</th><th>**2:12,5 → 1:55,4** (−17,1 s), legenda com destaque, 8 s de processamento</th></tr> <tr><th>revisão pontual</th><th>&quot;devolve a pausa depois de *eu levanto essa questão*&quot; → só esse item voltou → 1:57,7</th></tr> <tr><th>projeto editável</th><th>15 trechos em `projeto.mlt` e `projeto.edl`, legenda `.srt`</th></tr> </table> <p>Se o corte fosse automático, sem plano, o vídeo teria perdido cinco "um" no meio das frases. **É por isso que o plano</p> <p>vem antes do corte.** O kit foi corrigido depois disso: na 0.1.1 "um" só conta como muleta em inglês, e na 0.1.2 um item recusado fica protegido de qualquer outro corte (na 1ª rodada, uma pausa aprovada que caía dentro do "um" levou a palavra junto; os números acima são da rodada corrigida). Tudo em</p> <p><a href="exemplos/simulacao/"><code>exemplos/simulacao/</code></a>.</p> <h2>Instalação técnica</h2> <h3>Precisa de</h3> <ul> <li><code>ffmpeg</code> e Python 3 (sem bibliotecas extras);</li> <li>uma transcrição com tempo por palavra (<code>words.json</code> ou o JSON do Whisper com <code>segments[].words</code>).</li> </ul> <h3>Testes</h3> <p><code>python3 -m unittest discover -s tests</code> → 15 testes (item recusado protegido de outro corte, plano, aprovação, recusa, revisão que muda um item só, legenda que</p> <p>acompanha o corte, destaque, projeto MLT/EDL e um vídeo de verdade gerado e cortado pelo ffmpeg).</p> <h3>Comandos</h3> <pre>
 python3 ferramentas/editar.py plano     words.json --video bruto.mp4 [--lingua pt|es|en]
 python3 ferramentas/editar.py aprovar   plano.json [--recusar 5,9]
 python3 ferramentas/editar.py aplicar   plano.json --destacar &quot;termo 1,termo 2&quot;
 python3 ferramentas/editar.py revisar   plano.json --restaurar-depois &quot;trecho da fala&quot;   # ou --restaurar N
 python3 ferramentas/editar.py exportar  plano.json [--fps 30]
-</pre>
-<p>Transcrição com tempo por palavra (exemplo com Whisper): <code>whisper bruto.mp4 --language pt --word_timestamps True --output_format json</code>.</p>
-<h2>O processo, do início ao fim</h2>
-<p>1. 🧠 Você: o pedido (manter, tirar, preservar) — <code>prompts/PROMPTS.md</code> §1.</p>
-<p>2. ⚙️ Transcrição com tempo por palavra → <code>words.json</code>.</p>
-<p>3. ⚙️ <code>editar.py plano</code> → <code>plano.md</code> (nada cortado).</p>
-<p>4. 🧠 Você: <code>editar.py aprovar [--recusar …]</code>.</p>
-<p>5. ⚙️ <code>editar.py aplicar</code> → <code>rascunho-v1.mp4</code> + <code>.srt</code> + <code>.ass</code>.</p>
-<p>6. 🧠 Você: correção pontual → <code>editar.py revisar</code> → <code>aplicar</code> de novo.</p>
-<p>7. ⚙️ <code>editar.py exportar</code> → <code>projeto.mlt</code> + <code>projeto.edl</code>.</p>
-<h2>Limites</h2>
-<p>Ver <a href="LIMITES.md"><code>LIMITES.md</code></a>: o plugin do CapCut não foi testado aqui; a abertura do <code>.mlt</code>/<code>.edl</code> nos editores</p>
-<p>não foi testada nesta máquina; o detector de frase repetida só olha frases vizinhas (repetição dentro da mesma frase passa); o projeto .mlt/.edl é para editor de computador, não abre no CapCut.</p>
-<p>Licença MIT · conteúdo aberto e gratuito do <strong><a href="https://linnoff88-dev.github.io/arckhe-edita-conversando">https://linnoff88-dev.github.io/arckhe-edita-conversando</a></strong>.</p>
-</div>
-<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-edita-conversando">arckhe-edita-conversando</a></div>
-</body>
-</html>
+</pre> <p>Transcrição com tempo por palavra (exemplo com Whisper): <code>whisper bruto.mp4 --language pt --word_timestamps True --output_format json</code>.</p> <h2>O processo, do início ao fim</h2> <p>1. 🧠 Você: o pedido (manter, tirar, preservar) — <code>prompts/PROMPTS.md</code> §1.</p> <p>2. ⚙️ Transcrição com tempo por palavra → <code>words.json</code>.</p> <p>3. ⚙️ <code>editar.py plano</code> → <code>plano.md</code> (nada cortado).</p> <p>4. 🧠 Você: <code>editar.py aprovar [--recusar …]</code>.</p> <p>5. ⚙️ <code>editar.py aplicar</code> → <code>rascunho-v1.mp4</code> + <code>.srt</code> + <code>.ass</code>.</p> <p>6. 🧠 Você: correção pontual → <code>editar.py revisar</code> → <code>aplicar</code> de novo.</p> <p>7. ⚙️ <code>editar.py exportar</code> → <code>projeto.mlt</code> + <code>projeto.edl</code>.</p> <h2>Limites</h2> <p>Ver <a href="LIMITES.md"><code>LIMITES.md</code></a>: o plugin do CapCut não foi testado aqui; a abertura do <code>.mlt</code>/<code>.edl</code> nos editores</p> <p>não foi testada nesta máquina; o detector de frase repetida só olha frases vizinhas (repetição dentro da mesma frase passa); o projeto .mlt/.edl é para editor de computador, não abre no CapCut.</p> <p>Licença MIT · conteúdo aberto e gratuito do <strong><a href="https://linnoff88-dev.github.io/arckhe-edita-conversando">https://linnoff88-dev.github.io/arckhe-edita-conversando</a></strong>.</p> </div> <div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-edita-conversando">arckhe-edita-conversando</a></div> </body> </html> 

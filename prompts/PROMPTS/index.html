@@ -1,11 +1,4 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prompts — ARCKHÉ AI</title>
-<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-edita-conversando/capa/favicon.ico" type="image/x-icon">
-<style>
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Prompts — ARCKHÉ AI</title><link rel="icon" href="https://linnoff88-dev.github.io/arckhe-edita-conversando/capa/favicon.ico" type="image/x-icon"><style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
 .hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
@@ -29,17 +22,7 @@ td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
 .nav a:hover{border-color:#6C67BD;color:#6C67BD}
 .rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
 .rodape a{color:#697B93}
-</style>
-</head>
-<body>
-<div class="hero"><h1>Prompts</h1><p>ARCKHÉ AI</p></div>
-<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-edita-conversando/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-edita-conversando/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-edita-conversando/docs/">Docs</a></div>
-<div class="wrap">
-<p>Servem no Codex (com ou sem o plugin do CapCut), no Claude Code ou em qualquer agente que mexa em arquivos.</p>
-<p>Troque o que está entre <code>< ></code>. A regra de ouro é a mesma em todos: **plano com tempo antes do corte, e nada é</p>
-<p>cortado sem o seu sim.**</p>
-<h2>1. O pedido (o mais importante)</h2>
-<pre>
+</style></head><body><div class="hero"><h1>Prompts</h1><p>ARCKHÉ AI</p></div><div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-edita-conversando/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-edita-conversando/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-edita-conversando/">Docs</a></div><div class="wrap"><p>Servem no Codex (com ou sem o plugin do CapCut), no Claude Code ou em qualquer agente que mexa em arquivos.</p><p>Troque o que está entre <code>< ></code>. A regra de ouro é a mesma em todos: **plano com tempo antes do corte, e nada é</p><p>cortado sem o seu sim.**</p><h2>1. O pedido (o mais importante)</h2><pre>
 Edite o vídeo &lt;bruto.mp4&gt;, uma gravação minha falando para a câmera sobre &lt;assunto&gt;.
 MANTENHA: a minha voz, a ordem dos &lt;3&gt; pontos e o sentido de tudo o que eu digo.
 TIRE: muletas (&quot;ãh&quot;, &quot;hum&quot;), frases que eu repeti para dizer melhor e pausas que distraem.
@@ -47,36 +30,15 @@ PRESERVE: as pausas naturais que ajudam a entender (depois de uma pergunta, ante
 PRIMEIRO me mostre um PLANO DE EDIÇÃO com tempo (início–fim, o que muda, por quê) e ESPERE a minha aprovação.
 Depois de aprovado: faça um rascunho mais limpo, legenda em português com os termos &lt;termo 1&gt;, &lt;termo 2&gt; destacados,
 e me devolva um projeto que eu consiga abrir e mexer no editor.
-</pre>
-<p>Com o kit, o agente roda: <code>python3 ferramentas/editar.py plano words.json --video bruto.mp4</code> e te mostra <code>plano.md</code>.</p>
-<h2>2. A aprovação (leia o plano antes)</h2>
-<pre>
+</pre><p>Com o kit, o agente roda: <code>python3 ferramentas/editar.py plano words.json --video bruto.mp4</code> e te mostra <code>plano.md</code>.</p><h2>2. A aprovação (leia o plano antes)</h2><pre>
 Aprovo o plano, menos os itens &lt;5, 9&gt;: &lt;motivo, ex.: &quot;um&quot; ali é artigo, não muleta&gt;.
-</pre>
-<p>→ <code>python3 ferramentas/editar.py aprovar plano.json --recusar 5,9</code> e depois <code>aplicar plano.json --destacar "<termos>"</code>.</p>
-<h2>3. A revisão pontual (muda UMA decisão)</h2>
-<pre>
+</pre><p>→ <code>python3 ferramentas/editar.py aprovar plano.json --recusar 5,9</code> e depois <code>aplicar plano.json --destacar "<termos>"</code>.</p><h2>3. A revisão pontual (muda UMA decisão)</h2><pre>
 Devolve a pausa natural logo depois de &quot;&lt;trecho da fala&gt;&quot;. Mantém todos os outros cortes aprovados,
 a minha voz e os &lt;3&gt; pontos. A legenda acompanha o tempo novo. Me mostra a versão revisada.
-</pre>
-<p>→ <code>python3 ferramentas/editar.py revisar plano.json --restaurar-depois "<trecho>"</code> e <code>aplicar</code> de novo.</p>
-<p>Não peça "refaz a edição": você perde as decisões boas que já aprovou.</p>
-<h2>4. O projeto editável</h2>
-<pre>
+</pre><p>→ <code>python3 ferramentas/editar.py revisar plano.json --restaurar-depois "<trecho>"</code> e <code>aplicar</code> de novo.</p><p>Não peça "refaz a edição": você perde as decisões boas que já aprovou.</p><h2>4. O projeto editável</h2><pre>
 Exporta o projeto para eu abrir no &lt;Shotcut | Kdenlive | DaVinci Resolve | Premiere&gt;, com cada corte como uma emenda
 que eu possa desfazer, e a legenda em .srt separada.
-</pre>
-<p>→ <code>python3 ferramentas/editar.py exportar plano.json</code> → <code>projeto.mlt</code> + <code>projeto.edl</code> + <code>rascunho-vN.srt</code>.</p>
-<h2>5. Instalar o plugin oficial do CapCut no Codex (se você quiser o caminho deles)</h2>
-<p>Na página oficial <code>capcut.com/tools/capcut-x-codex</code> há um prompt de instalação para colar numa tarefa do app de desktop</p>
-<p>do ChatGPT/Codex. Ele manda o agente baixar um arquivo de instruções (SKILL.md) do CapCut e seguir a instalação e o login.</p>
-<p>Antes de colar, peça:</p>
-<pre>
+</pre><p>→ <code>python3 ferramentas/editar.py exportar plano.json</code> → <code>projeto.mlt</code> + <code>projeto.edl</code> + <code>rascunho-vN.srt</code>.</p><h2>5. Instalar o plugin oficial do CapCut no Codex (se você quiser o caminho deles)</h2><p>Na página oficial <code>capcut.com/tools/capcut-x-codex</code> há um prompt de instalação para colar numa tarefa do app de desktop</p><p>do ChatGPT/Codex. Ele manda o agente baixar um arquivo de instruções (SKILL.md) do CapCut e seguir a instalação e o login.</p><p>Antes de colar, peça:</p><pre>
 Antes de instalar qualquer coisa: baixe e me mostre o SKILL.md que esse prompt pede, resuma o que ele instala,
 que permissões pede e para onde o meu vídeo vai. Só siga depois do meu sim.
-</pre>
-<p>Depois de instalado, use os prompts 1–4 do mesmo jeito: o método é o mesmo, muda só quem corta.</p>
-</div>
-<div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-edita-conversando/">arckhe-edita-conversando</a></div>
-</body>
-</html>
+</pre><p>Depois de instalado, use os prompts 1–4 do mesmo jeito: o método é o mesmo, muda só quem corta.</p></div><div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-edita-conversando/">arckhe-edita-conversando</a></div></body></html>
