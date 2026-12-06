@@ -99,4 +99,4 @@ in the editors was not tested on this machine; the repeated-sentence detector on
 (repetition within the same sentence gets through); the .mlt/.edl project is for desktop editors and does not open in
 CapCut.
 
-MIT License · open and free content from **[https://linnoff88-dev.github.io/arckhe-edita-conversando](https://linnoff88-dev.github.io/arckhe-edita-conversando)**.
+MIT License · open and free content from **[https://linnoff88-dev.github.io/arckhe-edita-conversando/](https://linnoff88-dev.github.io/arckhe-edita-conversando/)**.

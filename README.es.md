@@ -95,4 +95,4 @@ Transcripción con tiempo por palabra (ejemplo con Whisper): `whisper bruto.mp4 
 Ver [`LIMITES.md`](LIMITES.md) (en portugués): el plugin de CapCut no se probó aquí; la apertura del `.mlt`/`.edl` en los editores
 no se probó en esta máquina; el detector de frases repetidas solo revisa frases vecinas (una repetición dentro de la misma frase pasa sin detectarse); el proyecto .mlt/.edl es para editores de computadora, no se abre en CapCut.
 
-Licencia MIT · contenido abierto y gratuito de **[https://linnoff88-dev.github.io/arckhe-edita-conversando](https://linnoff88-dev.github.io/arckhe-edita-conversando)**.
+Licencia MIT · contenido abierto y gratuito de **[https://linnoff88-dev.github.io/arckhe-edita-conversando/](https://linnoff88-dev.github.io/arckhe-edita-conversando/)**.
